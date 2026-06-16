@@ -1,0 +1,8 @@
+server:
+  port: 3040
+jena:
+  fuseki:
+    server-url: http://localhost:3030
+    dataset: travel_kg_v4
+    username:
+    password:
