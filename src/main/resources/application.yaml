@@ -6,3 +6,4 @@ jena:
     dataset: travel_kg_v4
     username:
     password:
+    show-sparql: true

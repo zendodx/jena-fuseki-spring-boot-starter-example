@@ -1,6 +1,7 @@
 package io.github.jenafuseki.starter.example.service;
 
 import io.github.jenafuseki.starter.core.JenaFusekiTemplate;
+import io.github.jenafuseki.starter.core.wrapper.SelectWrapper;
 import org.apache.jena.rdf.model.RDFNode;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
@@ -19,6 +20,10 @@ public class KnowledgeGraphService {
      */
     public Map<String, RDFNode> selectOne(String sparql) {
         return fusekiTemplate.selectOne(sparql);
+    }
+
+    public Map<String, RDFNode> selectOne(SelectWrapper wrapper) {
+        return fusekiTemplate.selectOne(wrapper);
     }
 
     /**
